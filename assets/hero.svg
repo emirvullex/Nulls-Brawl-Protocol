@@ -1,1 +1,82 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="640" fill="#0d1117"/>
+  <text x="40" y="54" font-size="30" font-weight="700" fill="#e6edf3">Nulls Brawl Protocol</text>
+  <text x="40" y="80" font-size="14" fill="#8b949e">Reverse-engineering documentation of the Nulls Brawl native stack</text>
+
+  <rect x="30" y="112" width="290" height="160" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="50" y="142" font-size="17" font-weight="700" fill="#58a6ff">libg.so</text>
+  <text x="50" y="160" font-size="11" fill="#8b949e">Supercell Titan engine · ~20.6 MB</text>
+  <text x="50" y="186" font-size="12" fill="#c9d1d9">• Game core + protection glue</text>
+  <text x="50" y="206" font-size="12" fill="#c9d1d9">• Re-signed, largely stock</text>
+  <text x="50" y="226" font-size="12" fill="#c9d1d9">• Signature &amp; root checks intact</text>
+  <text x="50" y="246" font-size="11" fill="#8b949e">fake billing · nulls deeplink · stubs</text>
+
+  <rect x="355" y="112" width="290" height="160" rx="10" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="375" y="142" font-size="17" font-weight="700" fill="#3fb950">libscid_sdk.so</text>
+  <text x="375" y="160" font-size="11" fill="#8b949e">~93 KB · dual identity</text>
+  <text x="375" y="186" font-size="12" fill="#c9d1d9">• Hollow Supercell ABI shell</text>
+  <text x="375" y="206" font-size="12" fill="#c9d1d9">• NTConnect account bridge</text>
+  <text x="375" y="226" font-size="12" fill="#c9d1d9">• No native network I/O</text>
+  <text x="375" y="246" font-size="11" fill="#8b949e">SupercellId · SupercellSocial preserved</text>
+
+  <rect x="680" y="112" width="290" height="160" rx="10" fill="#161b22" stroke="#bc8cff" stroke-width="1.5"/>
+  <text x="700" y="142" font-size="17" font-weight="700" fill="#bc8cff">libwildcat.so</text>
+  <text x="700" y="160" font-size="11" fill="#8b949e">frida-core fork (Vala) · v4.2.1</text>
+  <text x="700" y="186" font-size="12" fill="#c9d1d9">• QuickJS + GumJS runtime</text>
+  <text x="700" y="206" font-size="12" fill="#c9d1d9">• Signed JS script loader</text>
+  <text x="700" y="226" font-size="12" fill="#c9d1d9">• Java JSON-RPC bridge</text>
+  <text x="700" y="246" font-size="11" fill="#8b949e">server.vala · daniillnull</text>
+
+  <line x1="320" y1="192" x2="353" y2="192" stroke="#8b949e" stroke-width="1.5" marker-end="url(#ah)"/>
+  <text x="337" y="184" font-size="9" fill="#8b949e" text-anchor="middle">ABI</text>
+
+  <text x="40" y="312" font-size="12" fill="#8b949e" letter-spacing="2">JAVA LAYER</text>
+
+  <rect x="30" y="326" width="290" height="56" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="50" y="350" font-size="13" font-weight="600" fill="#c9d1d9">ModificationLoader</text>
+  <text x="50" y="368" font-size="11" fill="#8b949e">getFilePath · (native → Java)</text>
+
+  <rect x="355" y="326" width="290" height="56" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="375" y="350" font-size="13" font-weight="600" fill="#c9d1d9">NTConnect</text>
+  <text x="375" y="368" font-size="11" fill="#8b949e">bind · load · QR · profile (JNI)</text>
+
+  <rect x="680" y="326" width="290" height="56" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="700" y="350" font-size="13" font-weight="600" fill="#c9d1d9">WildCat.meow() RPC</text>
+  <text x="700" y="368" font-size="11" fill="#8b949e">blocking JSON · Java → native</text>
+
+  <line x1="500" y1="276" x2="500" y2="322" stroke="#30363d" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="825" y1="276" x2="825" y2="322" stroke="#30363d" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="770" y1="276" x2="210" y2="322" stroke="#30363d" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <text x="40" y="440" font-size="12" fill="#8b949e" letter-spacing="2">SCRIPT SUPPLY CHAIN</text>
+
+  <rect x="30" y="456" width="200" height="52" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="130" y="478" font-size="12" font-weight="600" fill="#c9d1d9" text-anchor="middle">wildcat</text>
+  <text x="130" y="494" font-size="10" fill="#8b949e" text-anchor="middle">lib/wildcat/server.vala</text>
+
+  <rect x="290" y="446" width="380" height="56" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.2"/>
+  <text x="310" y="470" font-size="12" font-weight="600" fill="#3fb950">https://wildcat-api.dnull.xyz</text>
+  <text x="310" y="488" font-size="10" fill="#8b949e">/v2/script/{a}/{b}/{c} · signed payload</text>
+
+  <rect x="290" y="514" width="380" height="56" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.2"/>
+  <text x="310" y="538" font-size="12" font-weight="600" fill="#f0883e">http://wildcat-api.royalegame.win</text>
+  <text x="310" y="556" font-size="10" fill="#8b949e">insecure transport · same template</text>
+
+  <line x1="230" y1="472" x2="286" y2="464" stroke="#8b949e" stroke-width="1.2" marker-end="url(#ah)"/>
+  <line x1="230" y1="492" x2="286" y2="540" stroke="#8b949e" stroke-width="1.2" marker-end="url(#ah)"/>
+
+  <rect x="700" y="446" width="270" height="124" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="720" y="472" font-size="12" font-weight="600" fill="#c9d1d9">at runtime</text>
+  <text x="720" y="494" font-size="11" fill="#8b949e">signed JS script → QuickJS</text>
+  <text x="720" y="512" font-size="11" fill="#8b949e">→ frida-gum hooks</text>
+  <text x="720" y="530" font-size="11" fill="#8b949e">→ libg.so (game logic)</text>
+  <text x="720" y="548" font-size="11" fill="#8b949e">→ response via Java RPC</text>
+
+  <text x="500" y="618" font-size="12" fill="#8b949e" text-anchor="middle">runtime hooking · signed JS scripts · one-way ABI dependency · account layer replaced in-place</text>
+</svg>
