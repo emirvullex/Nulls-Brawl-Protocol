@@ -1,4 +1,4 @@
-# Nulls Brawl Internals
+# Nulls Brawl Protocol
 
 Reverse-engineering documentation of the **Nulls Brawl** (private server Brawl Stars) client
 native stack: `libg.so` (game + Titan engine), `libscid_sdk.so` (account bridge), and
