@@ -1,10 +1,12 @@
 # Nulls Brawl Protocol
 
-Reverse-engineering documentation of the **Nulls Brawl** (private server Brawl Stars) client
-native stack: `libg.so` (game + Titan engine), `libscid_sdk.so` (account bridge), and
+![Nulls Brawl native stack](assets/hero.svg)
+
+**Reverse-engineering documentation of how Nulls Brawl works** — the client's
+native stack: `libg.so` (game core), `libscid_sdk.so` (account bridge), and
 `libwildcat.so` (embedded modding runtime).
 
-> **Disclaimer:** This project is for educational/research purposes only. Not affiliated with
+> **Disclaimer:** Educational/research purposes only. Not affiliated with
 > Supercell or Nulls.gg. All analysis was performed on publicly distributed binaries.
 
 ## Status
@@ -41,3 +43,10 @@ Work in progress — architecture-level documentation complete, deep logic cover
 - [Pipelines](docs/05-pipelines.md)
 - [Open questions / leads](docs/06-open-questions.md)
 - [Methodology & tooling](docs/07-methodology.md)
+
+## Repository settings
+
+**Description:**
+`Reverse-engineering documentation of how Nulls Brawl works — libg.so · libscid_sdk.so · libwildcat.so`
+
+**Topics:** `reverse-engineering` `brawl-stars` `android` `frida` `nulls`
